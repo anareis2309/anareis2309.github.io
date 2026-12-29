@@ -14,7 +14,7 @@ My online CV, designed for how recruiters actually read:
 
 ## Other things I have built
 
-- [Levelsight](https://levelsight.vercel.app): growth plans for product managers, based on real job postings.
+- Levelsight: growth plans for product managers, based on real job postings (in private testing).
 - [StationStrap](https://anareis2309.github.io/StationStrap/): TRX strength training for triathletes, HYROX athletes and surfers.
 
 Find me on [LinkedIn](https://www.linkedin.com/in/ana-reis-pm).
