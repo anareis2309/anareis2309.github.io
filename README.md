@@ -4,7 +4,7 @@ My online CV, designed for how recruiters actually read:
 
 - **Ten seconds:** the first screen covers who I am, my languages and three key results.
 - **A few minutes:** each role opens in place, with what I did and what changed.
-- **Interested in more:** four case studies tell how the products were built and grown.
+- **Interested in more:** six case studies tell how the products were built and grown.
 
 ## How it is built
 
